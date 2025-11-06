@@ -1,0 +1,39 @@
+
+.mydata{
+     display:flex;
+     flex-direction: column;
+     width:500px ;
+     margin-left:60%;
+     padding:10px;
+}    
+.form{
+    display: flex;
+    flex-direction: column;
+}
+.sign{
+    text-align: center;
+}
+.form input{
+    margin-top: 10px;
+    padding:10px
+}
+.position{
+    display: flex;
+    flex-direction: row;
+}
+.btn{
+    padding: 10px;
+    background-color: red;
+}
+.Login p{
+ text-align: center;
+}
+.image{
+    display:block;
+    margin-left:50px auto;
+    position: absolute;
+    top:0;
+    width: 50%;
+    height: 70%;
+    
+}
